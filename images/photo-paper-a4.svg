@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#11316e"/>
+      <stop offset="1" stop-color="#070f27"/>
+    </linearGradient>
+    <linearGradient id="photo" x2="0" y2="1">
+      <stop stop-color="#73d6ff"/>
+      <stop offset=".56" stop-color="#8ebcff"/>
+      <stop offset=".57" stop-color="#f3a974"/>
+      <stop offset="1" stop-color="#1c3b74"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+      <feOffset dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".35"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="500" rx="30" fill="url(#bg)"/>
+  <circle cx="170" cy="125" r="130" fill="#54c7ff" opacity=".12"/>
+  <circle cx="660" cy="390" r="190" fill="#2f7bff" opacity=".12"/>
+  <path d="m234 111 355-28 52 311-355 29z" fill="#31589f" filter="url(#shadow)"/>
+  <path d="m204 91 355-28 52 311-355 29z" fill="#eaf1ff"/>
+  <path d="m246 125 272-21 28 167-272 21z" fill="url(#photo)"/>
+  <path d="m246 247 75-71 59 48 57-81 109 95 6 34-300 24z" fill="#17376b" opacity=".9"/>
+  <circle cx="466" cy="154" r="20" fill="#fff0c2"/>
+  <path d="m245 320 245-19" stroke="#a9bbdf" stroke-width="10" stroke-linecap="round"/>
+  <path d="m249 350 174-14" stroke="#a9bbdf" stroke-width="10" stroke-linecap="round"/>
+  <rect x="505" y="335" width="124" height="62" rx="18" fill="#2f7bff"/>
+  <text x="567" y="376" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#fff">A4</text>
+  <path d="m234 96 24 1-26 340-24 2z" fill="#fff" opacity=".3"/>
+</svg>
