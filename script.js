@@ -29,3 +29,25 @@ const printPaper = () => {
 
 setInterval(printPaper, 20000);
 
+const productsWindow = $('products-window');
+const openProducts = $('open-products');
+const closeProducts = productsWindow?.querySelector('.window-close');
+
+openProducts?.addEventListener('click', () => {
+  if (typeof productsWindow?.showModal === 'function') {
+    productsWindow.showModal();
+  } else {
+    productsWindow.setAttribute('open', '');
+  }
+});
+
+closeProducts?.addEventListener('click', () => productsWindow.close());
+
+productsWindow?.addEventListener('click', event => {
+  if (event.target === productsWindow) productsWindow.close();
+});
+
+productsWindow?.querySelectorAll('.window-product, .window-contact').forEach(link => {
+  link.addEventListener('click', () => productsWindow.close());
+});
+

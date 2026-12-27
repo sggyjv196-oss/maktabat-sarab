@@ -22,7 +22,7 @@
     <p class="eyebrow"><span></span> الطباعة والقرطاسية في مكان واحد</p>
     <h1>معاملتك مطبوعة بوضوح، وصورك على ورق يليق بها</h1>
     <p>طباعة المعاملات وورق الصور، مع تشكيلة من الأقلام والقرطاسية المدرسية. للاستفسار تواصل معنا عبر تيليجرام.</p>
-    <a class="btn" href="#products">استكشف المنتجات</a>
+    <button class="btn" id="open-products" type="button" aria-haspopup="dialog" aria-controls="products-window">استكشف المنتجات</button>
     <div class="hero-tags" aria-label="خدماتنا">
       <span>طباعة معاملات</span><span>ورق صور A4</span><span>قرطاسية مدرسية</span><span>توصيل لجميع المناطق</span>
     </div>
@@ -99,6 +99,41 @@
   <a class="btn contact-link" href="tg://resolve?domain=ssssl_12" data-telegram-link dir="ltr">@ssssl_12</a>
 </section>
 </main>
+
+<dialog id="products-window" class="products-window" aria-labelledby="products-window-title">
+  <div class="products-window-shell">
+    <header class="window-header">
+      <div>
+        <p class="window-eyebrow">تشكيلة مكتبة سراب</p>
+        <h2 id="products-window-title">كل ما تحتاجه في مكان واحد</h2>
+      </div>
+      <button class="window-close" type="button" aria-label="إغلاق نافذة المنتجات">&times;</button>
+    </header>
+    <div class="window-products">
+      <a class="window-product" href="#delivery">
+        <img src="images/photo-paper-a4.svg" alt="ورق صور A4" loading="lazy">
+        <span><b>ورق صور A4</b><small>صور وتصاميم بجودة واضحة</small></span>
+        <i aria-hidden="true">‹</i>
+      </a>
+      <a class="window-product" href="#products">
+        <img src="images/pens.svg" alt="أقلام للكتابة والرسم" loading="lazy">
+        <span><b>أقلام للكتابة والرسم</b><small>ألوان وأدوات للدراسة والإبداع</small></span>
+        <i aria-hidden="true">‹</i>
+      </a>
+      <a class="window-product" href="#products">
+        <img src="images/school-supplies.svg" alt="أدوات مدرسية" loading="lazy">
+        <span><b>أدوات مدرسية</b><small>دفاتر وأدوات تنظيم ودراسة</small></span>
+        <i aria-hidden="true">‹</i>
+      </a>
+      <a class="window-product" href="#products">
+        <img src="images/printing-service.svg" alt="خدمة طباعة المعاملات" loading="lazy">
+        <span><b>طباعة المعاملات</b><small>طباعة رسمية وكتب وأوراق</small></span>
+        <i aria-hidden="true">‹</i>
+      </a>
+    </div>
+    <a class="btn window-contact" href="#contact">تواصل معنا</a>
+  </div>
+</dialog>
 
 <footer>مكتبة سراب، جميع الحقوق محفوظة © <span id="year"></span></footer>
 <script src="script.js"></script>

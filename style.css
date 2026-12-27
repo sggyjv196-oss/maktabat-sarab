@@ -59,10 +59,27 @@ article p{margin:0;color:#adbfdf}
 .contact-section h2{margin-bottom:8px}
 .contact-section p{margin-bottom:20px}
 .contact-link{min-width:190px;box-shadow:0 8px 25px #2f7bff44}
+.products-window{width:min(760px,calc(100% - 28px));max-height:calc(100dvh - 28px);margin:auto;padding:0;border:1px solid #54c7ff55;border-radius:26px;background:#07112b;color:var(--text);box-shadow:0 30px 90px #000c;overflow:hidden}
+.products-window::backdrop{background:#020712cc;backdrop-filter:blur(8px)}
+.products-window-shell{padding:22px}
+.window-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.window-header h2{margin:2px 0 0;font-size:clamp(1.35rem,4vw,2rem)}
+.window-eyebrow{color:var(--glow);font-size:.82rem;margin:0 0 4px}
+.window-close{flex:0 0 auto;width:42px;height:42px;border:1px solid #54c7ff44;border-radius:50%;background:#0d1b3d;color:var(--text);font-size:1.7rem;line-height:1;cursor:pointer}
+.window-close:hover{background:#173663;border-color:var(--glow)}
+.window-products{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.window-product{display:grid;grid-template-columns:92px 1fr auto;align-items:center;gap:12px;padding:10px;border:1px solid #2f7bff33;border-radius:16px;background:linear-gradient(145deg,#0d1b3d,#09142f);color:var(--text);transition:.22s}
+.window-product:hover{transform:translateY(-3px);border-color:#54c7ff88;background:#10234a}
+.window-product img{width:92px;height:76px;border-radius:11px;object-fit:cover}
+.window-product span{display:grid;gap:3px}
+.window-product b{font-size:.95rem}
+.window-product small{color:var(--muted);line-height:1.5}
+.window-product i{font-size:1.6rem;font-style:normal;color:var(--glow)}
+.window-contact{margin-top:16px}
 ol{margin-top:20px;padding-inline-start:24px}
 footer{text-align:center;padding:24px;border-top:1px solid #2f7bff44;color:var(--muted)}
 
 @keyframes print{from{translate:0 -100%}}
 @keyframes in{from{opacity:0;translate:0 16px}}
-@media(max-width:720px){.hero,.cards,.delivery-section{grid-template-columns:1fr}section{padding-block:44px}}
+@media(max-width:720px){.hero,.cards,.delivery-section{grid-template-columns:1fr}.window-products{grid-template-columns:1fr}.products-window-shell{padding:16px}.window-product{grid-template-columns:82px 1fr auto}.window-product img{width:82px;height:68px}section{padding-block:44px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
