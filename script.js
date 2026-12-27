@@ -27,7 +27,7 @@ const printPaper = () => {
   p.style.animation = '';
 };
 
-setInterval(printPaper, 20000);
+setInterval(printPaper, 5000);
 
 const productsWindow = $('products-window');
 const openProducts = $('open-products');
