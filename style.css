@@ -46,6 +46,16 @@ article .product-image{width:100%;aspect-ratio:8/5;object-fit:cover;border-radiu
 article:hover .product-image{transform:scale(1.025)}
 article h3{margin:9px 0 4px}
 article p{margin:0;color:#adbfdf}
+.product-price{margin-top:12px!important;color:var(--text)!important;font-size:.95rem}
+.product-price b{color:var(--glow);font-size:1.25rem}
+.product-preview{position:relative;width:100%;margin:0;padding:0;border:0;border-radius:13px;background:none;color:var(--text);cursor:pointer}
+.product-preview .product-image{margin-bottom:0}
+.preview-badge{position:absolute;left:12px;bottom:12px;padding:6px 11px;border:1px solid #fff5;border-radius:999px;background:#07112bcc;color:#fff;font-size:.78rem;box-shadow:0 8px 20px #0005;backdrop-filter:blur(8px)}
+.school-image-window{width:min(680px,calc(100% - 28px));max-height:calc(100dvh - 28px);margin:auto;padding:14px;border:1px solid #54c7ff55;border-radius:24px;background:#07112b;color:var(--text);box-shadow:0 30px 90px #000c;overflow:hidden}
+.school-image-window::backdrop{background:#020712cc;backdrop-filter:blur(8px)}
+.school-image-window h2{margin:4px 48px 12px 0;font-size:1.25rem}
+.school-image-window img{display:block;width:100%;max-height:calc(100dvh - 110px);object-fit:contain;border-radius:15px;background:#fff}
+.school-image-close{position:absolute;top:10px;left:12px;width:38px;height:38px;border:1px solid #54c7ff44;border-radius:50%;background:#0d1b3d;color:var(--text);font-size:1.5rem;line-height:1;cursor:pointer;z-index:2}
 .section-note{margin:-14px 0 24px}
 .delivery-section{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center;padding-top:24px}
 .delivery-copy h2{margin-bottom:10px}
@@ -74,6 +84,7 @@ article p{margin:0;color:#adbfdf}
 .window-product span{display:grid;gap:3px}
 .window-product b{font-size:.95rem}
 .window-product small{color:var(--muted);line-height:1.5}
+.window-product strong{color:var(--glow);font-size:.9rem}
 .window-product i{font-size:1.6rem;font-style:normal;color:var(--glow)}
 .window-contact{margin-top:16px}
 ol{margin-top:20px;padding-inline-start:24px}

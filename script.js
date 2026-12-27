@@ -51,3 +51,25 @@ productsWindow?.querySelectorAll('.window-product, .window-contact').forEach(lin
   link.addEventListener('click', () => productsWindow.close());
 });
 
+const schoolImageWindow = $('school-image-window');
+const closeSchoolImage = schoolImageWindow?.querySelector('.school-image-close');
+
+document.querySelectorAll('[data-school-preview]').forEach(button => {
+  button.addEventListener('click', event => {
+    event.preventDefault();
+    if (typeof productsWindow?.close === 'function' && productsWindow.open) {
+      productsWindow.close();
+    }
+    if (typeof schoolImageWindow?.showModal === 'function') {
+      schoolImageWindow.showModal();
+    } else {
+      schoolImageWindow.setAttribute('open', '');
+    }
+  });
+});
+
+closeSchoolImage?.addEventListener('click', () => schoolImageWindow.close());
+schoolImageWindow?.addEventListener('click', event => {
+  if (event.target === schoolImageWindow) schoolImageWindow.close();
+});
+

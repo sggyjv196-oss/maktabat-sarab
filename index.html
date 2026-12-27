@@ -55,10 +55,14 @@
       <p>تشكيلة أقلام ملونة وعملية للدراسة والكتابة والرسم.</p>
     </article>
     <article>
-      <img class="product-image" src="images/school-supplies.svg" alt="دفاتر وأدوات مدرسية" loading="lazy">
+      <button class="product-preview" type="button" data-school-preview aria-label="عرض صورة الأدوات المدرسية">
+        <img class="product-image" src="images/school-notebook.jpg" alt="دفتر وأدوات مدرسية" loading="lazy">
+        <span class="preview-badge">عرض الصورة</span>
+      </button>
       <span class="category">للدراسة</span>
       <h3>أدوات مدرسية</h3>
       <p>دفاتر وأدوات أساسية تساعد الطلاب في الدراسة وتنظيم الدروس.</p>
+      <p class="product-price"><b>30,000</b> دينار</p>
     </article>
     <article>
       <img class="product-image" src="images/printing-service.svg" alt="طابعة تطبع ورقة معاملة رسمية" loading="lazy">
@@ -120,11 +124,11 @@
         <span><b>أقلام للكتابة والرسم</b><small>ألوان وأدوات للدراسة والإبداع</small></span>
         <i aria-hidden="true">‹</i>
       </a>
-      <a class="window-product" href="#products">
-        <img src="images/school-supplies.svg" alt="أدوات مدرسية" loading="lazy">
-        <span><b>أدوات مدرسية</b><small>دفاتر وأدوات تنظيم ودراسة</small></span>
+      <button class="window-product" type="button" data-school-preview>
+        <img src="images/school-notebook.jpg" alt="أدوات مدرسية" loading="lazy">
+        <span><b>أدوات مدرسية</b><small>دفاتر وأدوات تنظيم ودراسة</small><strong>30,000 دينار</strong></span>
         <i aria-hidden="true">‹</i>
-      </a>
+      </button>
       <a class="window-product" href="#products">
         <img src="images/printing-service.svg" alt="خدمة طباعة المعاملات" loading="lazy">
         <span><b>طباعة المعاملات</b><small>طباعة رسمية وكتب وأوراق</small></span>
@@ -133,6 +137,12 @@
     </div>
     <a class="btn window-contact" href="#contact">تواصل معنا</a>
   </div>
+</dialog>
+
+<dialog id="school-image-window" class="school-image-window" aria-labelledby="school-image-title">
+  <button class="school-image-close" type="button" aria-label="إغلاق صورة الأدوات المدرسية">&times;</button>
+  <h2 id="school-image-title">الأدوات المدرسية</h2>
+  <img src="images/school-notebook.jpg" alt="دفتر وأقلام وأدوات مدرسية" loading="lazy">
 </dialog>
 
 <footer>مكتبة سراب، جميع الحقوق محفوظة © <span id="year"></span></footer>
